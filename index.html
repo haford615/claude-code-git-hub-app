@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fishing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>🎣 Fishing Game 🎣</h1>
+            <div class="score-board">
+                <div class="score">
+                    <span class="label">Score:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="high-score">
+                    <span class="label">High Score:</span>
+                    <span id="high-score">0</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="game-area">
+            <div class="water">
+                <div id="fishing-rod" class="fishing-rod">
+                    <div class="rod"></div>
+                    <div class="line" id="line"></div>
+                    <div class="hook" id="hook">🪝</div>
+                </div>
+                <div id="fish-container"></div>
+            </div>
+
+            <div class="controls">
+                <button id="cast-btn" class="cast-button">Cast Line</button>
+                <button id="reel-btn" class="reel-button" disabled>Reel In</button>
+            </div>
+        </div>
+
+        <div class="info-panel">
+            <h3>How to Play:</h3>
+            <ul>
+                <li>Click "Cast Line" to throw your fishing line</li>
+                <li>Wait for a fish to bite (watch for the animation!)</li>
+                <li>Click "Reel In" when a fish bites to catch it</li>
+                <li>Different fish are worth different points:</li>
+                <ul>
+                    <li>🐟 Small Fish: 10 points</li>
+                    <li>🐠 Medium Fish: 25 points</li>
+                    <li>🐡 Rare Fish: 50 points</li>
+                    <li>⭐ Legendary Fish: 100 points</li>
+                </ul>
+            </ul>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
